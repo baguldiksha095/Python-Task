@@ -96,5 +96,3 @@ while True:
 
         case _:
             print("Invalid choice! Please select an option from 1 to 6.")
-
-print("diksha")
