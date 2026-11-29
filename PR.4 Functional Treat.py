@@ -1,11 +1,8 @@
-# Function to calculate factorial using recursion
 def factorial(n):
     if n == 0 or n == 1:
         return 1
     return n * factorial(n - 1)
-
-
-# Function to return multiple dataset statistics
+    
 def dataset_statistics(data):
     total = sum(data)
     average = total / len(data)
@@ -13,9 +10,7 @@ def dataset_statistics(data):
     maximum = max(data)
 
     return total, average, minimum, maximum
-
-
-# Main program
+    
 data = []
 
 print("Welcome to the Data Analyzer and Transformer Program!")
@@ -33,7 +28,6 @@ while True:
 
     choice = int(input("\nPlease enter your choice: "))
 
-    # Option 1: Input data
     if choice == 1:
 
         user_input = input("Enter numbers separated by spaces: ")
@@ -43,7 +37,6 @@ while True:
         print("Data has been stored successfully!")
         print("1D Array:", data)
 
-    # Option 2: Display data summary
     elif choice == 2:
 
         if len(data) == 0:
@@ -58,7 +51,6 @@ while True:
             print("Sum of all values:", sum(data))
             print("Average value:",total / len(data) )
 
-    # Option 3: Calculate factorial
     elif choice == 3:
 
         num = int(input("Enter a number to calculate factorial: "))
@@ -69,7 +61,6 @@ while True:
         else:
             print("Factorial of", num, "is", factorial(num))
 
-    # Option 4: Filter data using lambda
     elif choice == 4:
 
         if len(data) == 0:
@@ -83,7 +74,6 @@ while True:
             )
             print("Filtered Data:", filtered_data)
 
-    # Option 5: Sort data
     elif choice == 5:
 
         if len(data) == 0:
@@ -106,7 +96,6 @@ while True:
             else:
                 print("Invalid sorting choice!")
 
-    # Option 6: Dataset statistics
     elif choice == 6:
 
         if len(data) == 0:
@@ -121,7 +110,6 @@ while True:
             print("Sum of all values:", total)
             print("Average value:", average)
             
-    # Option 7: Exit
     elif choice == 7:
 
         print("Thank you for using the Data Analyzer and Transformer Program. Goodbye!")
